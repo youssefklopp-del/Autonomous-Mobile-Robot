@@ -1,0 +1,11 @@
+Task 2
+Mode baseline
+Seed 443
+Finished true
+Seconds 81.95
+True final pose [x y yaw] [10.000745 0.00014362628 -1.2168462e-11]
+Estimated final pose [x y yaw] [10.000745 0.00014362628 -1.2168535e-11]
+Collision false
+Outer violation (m) 0
+Final position estimation error (m) 1.2924e-16
+Lane changes 2

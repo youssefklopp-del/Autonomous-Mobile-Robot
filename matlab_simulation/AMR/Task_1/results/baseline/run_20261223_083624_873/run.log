@@ -1,0 +1,17 @@
+TASK 1 | mode=baseline | seed=443
+PROGRESS | BASELINE | t=0.00 s | x_est=0.000/10.00 m | v_true=0.000 | v_measured=0.000 | cmd=0.243 | applied=0.243 | rows=40 | state=1
+PROGRESS | BASELINE | t=5.00 s | x_est=0.894/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=10.00 s | x_est=1.794/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=15.00 s | x_est=2.694/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=20.00 s | x_est=3.594/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=25.00 s | x_est=4.494/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=30.00 s | x_est=5.394/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=35.00 s | x_est=6.294/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=40.00 s | x_est=7.194/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | BASELINE | t=45.00 s | x_est=8.094/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+Tape end visually confirmed at 8.634 m
+PROGRESS | BASELINE | t=50.00 s | x_est=8.834/10.00 m | v_true=0.100 | v_measured=0.100 | cmd=0.100 | applied=0.100 | rows=31 | state=1
+PROGRESS | BASELINE | t=55.00 s | x_est=9.334/10.00 m | v_true=0.100 | v_measured=0.100 | cmd=0.100 | applied=0.100 | rows=5 | state=1
+Camera-to-heading transition at 9.369 m; 0.631 m remaining
+PROGRESS | BASELINE | t=60.00 s | x_est=9.834/10.00 m | v_true=0.100 | v_measured=0.100 | cmd=0.100 | applied=0.100 | rows=0 | state=2
+Finished=1 | mode=baseline | t=62.85 s | x_true=10.000 m | x_est=10.000 m | max center error=0.0000 m | outside=0.0000 m
