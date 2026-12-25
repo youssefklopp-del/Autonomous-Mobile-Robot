@@ -1,0 +1,31 @@
+{
+  "valid": false,
+  "reason": "ambiguous_lane_selection",
+  "metric_valid": false,
+  "metric_reason": "no_valid_lane",
+  "control_ready": false,
+  "confidence": 0.0,
+  "confidence_kind": "uncalibrated_heuristic",
+  "lateral_error_px": null,
+  "heading_image_rad": null,
+  "lateral_error_m": null,
+  "heading_error_rad": null,
+  "frame_id": "image",
+  "mapping_scope": "none",
+  "mapping_id": "",
+  "lookahead_m": 0.4,
+  "target_lane": "single",
+  "boundary_count": 3,
+  "boundary_rows": 0,
+  "sampled_rows": 32,
+  "source_stamp_ns": 1000000000,
+  "profile": "bench_unmounted",
+  "mount_id": "synthetic_mount",
+  "source_age_s": 0.0,
+  "threshold_used": 75.0,
+  "roi_rows_px": [
+    264,
+    441
+  ],
+  "processing_ms": 9.490700002061203
+}

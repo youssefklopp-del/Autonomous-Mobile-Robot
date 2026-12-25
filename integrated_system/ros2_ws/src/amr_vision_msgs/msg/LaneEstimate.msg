@@ -1,0 +1,29 @@
+# header.stamp is the source image time, not publication time.
+# header.frame_id is the output metric frame, or image optical frame for pixel-only data.
+std_msgs/Header header
+builtin_interfaces/Time published_stamp
+string image_frame_id
+bool valid
+bool metric_valid
+bool control_ready
+string reason
+string metric_reason
+float32 confidence
+string confidence_kind
+float32 lateral_error_px
+float32 sample_row_px
+float32 heading_image_rad
+float32 lateral_error_m
+float32 heading_error_rad
+float32 lane_width_m
+float32 lookahead_m
+float32 processing_ms
+float32 source_age_s
+uint8 boundary_count
+uint16 boundary_rows
+uint16 sampled_rows
+string target_lane
+string mapping_scope
+string mapping_id
+string profile
+string mount_id

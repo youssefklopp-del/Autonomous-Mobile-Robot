@@ -1,1 +1,9 @@
-
+__pycache__/
+*.pyc
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+integrated_system/ros2_ws/build/
+integrated_system/ros2_ws/install/
+integrated_system/ros2_ws/log/
+integrated_system/runs/

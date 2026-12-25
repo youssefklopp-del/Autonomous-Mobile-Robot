@@ -1,0 +1,16 @@
+{
+  "profile": "bench_unmounted",
+  "mount_id": "temporary_mount_A",
+  "roi_top": 0.38,
+  "roi_bottom": 0.53,
+  "threshold_mode": "manual",
+  "threshold": 75,
+  "target_lane": "right",
+  "timeout_s": 0.35,
+  "lookahead_m": 0.4,
+  "lane_width_m": 0.4,
+  "width_tolerance_m": 0.06,
+  "intrinsics_file": "",
+  "ground_file": "",
+  "tracking_tolerance_m": 0.1
+}

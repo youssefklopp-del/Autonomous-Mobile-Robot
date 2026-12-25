@@ -1,0 +1,59 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "camera_matrix": [
+    [
+      625.052302422149,
+      0.0,
+      308.73023932740824
+    ],
+    [
+      0.0,
+      625.5996597562536,
+      209.91438196685672
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    -0.33191559861251957,
+    -0.1167842865493781,
+    0.014635502963699075,
+    0.0022757798017050915,
+    0.0
+  ],
+  "rms_reprojection_px": 0.21055474780480185,
+  "inner_corners": [
+    9,
+    6
+  ],
+  "measured_square_mm": 25,
+  "used_images": [
+    "frame_000080.png",
+    "frame_000118.png",
+    "frame_000156.png",
+    "frame_000271.png",
+    "frame_000309.png",
+    "frame_000504.png",
+    "frame_000550.png",
+    "frame_000596.png",
+    "frame_000642.png",
+    "frame_000824.png",
+    "frame_000870.png",
+    "frame_000916.png",
+    "frame_000962.png",
+    "frame_001008.png",
+    "frame_001054.png",
+    "frame_001087.png",
+    "frame_001133.png",
+    "frame_001179.png",
+    "frame_001225.png"
+  ],
+  "quality_status": "EXPERIMENTAL_TOP_ONLY_NOT_FOR_CONTROL",
+  "model": "OpenCV CALIB_FIX_K3"
+}

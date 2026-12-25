@@ -1,0 +1,32 @@
+{
+  "case": "task1_feedback_loss",
+  "passed": true,
+  "state_history": [
+    "DISARMED",
+    "WAITING",
+    "ACQUIRE",
+    "FOLLOW",
+    "FAULT"
+  ],
+  "statuses": {
+    "driver": {
+      "mode": "mock",
+      "ready": true,
+      "armed": true,
+      "fault": "",
+      "bad_frames": 0,
+      "feedback_age_s": 0.2397274370005107
+    },
+    "control": {
+      "state": "FAULT",
+      "reason": "sensor_or_link_timeout",
+      "task": 1,
+      "lane_changes": 0,
+      "v_mps": 0.0,
+      "w_radps": 0.0,
+      "mode": "mock"
+    }
+  },
+  "commands_received": 67,
+  "evidence": "ROS graph + software peer; no camera or hardware"
+}

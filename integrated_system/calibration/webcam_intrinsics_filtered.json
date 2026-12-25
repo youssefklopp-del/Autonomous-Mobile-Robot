@@ -1,0 +1,82 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "inner_corners": [
+    9,
+    6
+  ],
+  "measured_square_mm": 25,
+  "camera_matrix": [
+    [
+      950.5891076461035,
+      0.0,
+      331.99013560650917
+    ],
+    [
+      0.0,
+      1157.4696017393514,
+      209.3586130443879
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    1.0896804608060635,
+    -50.62218396366274,
+    0.08222413036726638,
+    -0.0049492341531770625,
+    521.150027972006
+  ],
+  "rms_reprojection_px": 0.885062563410095,
+  "per_view_errors": [
+    {
+      "file": "frame_001179.png",
+      "rms_px": 0.2425098866224289
+    },
+    {
+      "file": "frame_001133.png",
+      "rms_px": 0.23897245526313782
+    },
+    {
+      "file": "frame_001225.png",
+      "rms_px": 0.23623043298721313
+    },
+    {
+      "file": "frame_001087.png",
+      "rms_px": 0.236077219247818
+    },
+    {
+      "file": "frame_000309.png",
+      "rms_px": 0.2507661283016205
+    },
+    {
+      "file": "frame_000271.png",
+      "rms_px": 0.24688249826431274
+    },
+    {
+      "file": "frame_000156.png",
+      "rms_px": 0.6190397143363953
+    },
+    {
+      "file": "frame_000550.png",
+      "rms_px": 2.352060317993164
+    }
+  ],
+  "used_images": [
+    "frame_001179.png",
+    "frame_001133.png",
+    "frame_001225.png",
+    "frame_001087.png",
+    "frame_000309.png",
+    "frame_000271.png",
+    "frame_000156.png",
+    "frame_000550.png"
+  ],
+  "quality_status": "EXPERIMENTAL_8_VIEWS",
+  "calibration_id": "17b08c821985336d"
+}

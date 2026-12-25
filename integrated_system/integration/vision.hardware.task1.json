@@ -1,0 +1,17 @@
+{
+  "profile": "robot_final",
+  "mount_id": "robot_cam_v2",
+  "roi_top": 0.154,
+  "roi_bottom": 0.259,
+  "threshold_mode": "blackhat",
+  "threshold": 18,
+  "target_lane": "right",
+  "timeout_s": 0.6,
+  "lookahead_m": 0.8,
+  "lane_width_m": 0.4,
+  "width_tolerance_m": 0.08,
+  "intrinsics_file": "calibration/intrinsics.json",
+  "ground_file": "calibration/ground.json",
+  "tracking_tolerance_m": 0.19,
+  "min_coverage": 0.65
+}

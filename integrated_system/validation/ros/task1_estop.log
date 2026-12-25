@@ -1,0 +1,9 @@
+[INFO] [launch]: All log files can be found below /home/basyouni/.ros/log/2026-12-21-14-57-35-696587-basyouni-desktop-5251
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [driver_node-1]: process started with pid [5266]
+[INFO] [control_node-2]: process started with pid [5267]
+[control_node-2] [INFO] [1797857857.578656460] [amr_control]: Controller disarmed; mode=mock
+[driver_node-1] [INFO] [1797857857.711096343] [amr_driver]: Driver armed=True
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control_node-2]: process has finished cleanly [pid 5267]
+[INFO] [driver_node-1]: process has finished cleanly [pid 5266]

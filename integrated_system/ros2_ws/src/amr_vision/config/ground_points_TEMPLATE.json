@@ -1,0 +1,15 @@
+{
+  "image_size": [640, 480],
+  "image_points_px": [[null,null],[null,null],[null,null],[null,null]],
+  "ground_points_m": [[null,null],[null,null],[null,null],[null,null]],
+  "validation_image_px": [[null,null],[null,null]],
+  "validation_ground_m": [[null,null],[null,null]],
+  "pixel_space": "raw",
+  "intrinsics_id": "",
+  "scope": "bench",
+  "frame_id": "bench_ground",
+  "mount_id": "temporary_mount_A",
+  "mount_verified": false,
+  "on_robot_validated": false,
+  "max_validation_error_m": 0.015
+}

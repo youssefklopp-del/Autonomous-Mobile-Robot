@@ -1,0 +1,24 @@
+test_bench_cannot_pass_physical_lane_gate (test_system.ControlGates.test_bench_cannot_pass_physical_lane_gate) ... ok
+test_invalid_configuration (test_system.ControlGates.test_invalid_configuration) ... ok
+test_ir_does_not_claim_a_distance (test_system.ControlGates.test_ir_does_not_claim_a_distance) ... ok
+test_software_peer_requires_esp_command_ttl (test_system.ControlGates.test_software_peer_requires_esp_command_ttl) ... ok
+test_positive_yaw_means_right_wheel_faster (test_system.GeometryBehavior.test_positive_yaw_means_right_wheel_faster) ... ok
+test_straight_and_turning_odometry (test_system.GeometryBehavior.test_straight_and_turning_odometry) ... ok
+test_crc_and_fragmentation_and_oversize_recovery (test_system.ProtocolBehavior.test_crc_and_fragmentation_and_oversize_recovery) ... ok
+test_physical_gate (test_system.ProtocolBehavior.test_physical_gate) ... ok
+test_replayed_feedback_does_not_keep_link_alive (test_system.ProtocolBehavior.test_replayed_feedback_does_not_keep_link_alive) ... ok
+test_serial_driver_disarmed_until_explicit_enable (test_system.ProtocolBehavior.test_serial_driver_disarmed_until_explicit_enable) ... ok
+test_faults_stop_and_latch (test_system.TaskBehavior.test_faults_stop_and_latch) ... ok
+test_moving_obstacles_moves_trigger_positions (test_system.TaskBehavior.test_moving_obstacles_moves_trigger_positions) ... ok
+test_no_obstacle_means_no_position_triggered_lane_changes (test_system.TaskBehavior.test_no_obstacle_means_no_position_triggered_lane_changes) ... ok
+test_noisy_observations (test_system.TaskBehavior.test_noisy_observations) ... ok
+test_task1_completes (test_system.TaskBehavior.test_task1_completes) ... ok
+test_task2_two_sensor_triggered_changes (test_system.TaskBehavior.test_task2_two_sensor_triggered_changes) ... ok
+test_one_boundary_is_never_a_lane (test_tracked_vision.TrackedVision.test_one_boundary_is_never_a_lane) ... skipped 'OpenCV is not installed on this Windows host; run on the Pi'
+test_three_boundaries_follow_pose_prediction (test_tracked_vision.TrackedVision.test_three_boundaries_follow_pose_prediction) ... skipped 'OpenCV is not installed on this Windows host; run on the Pi'
+test_two_boundaries_need_matching_prediction (test_tracked_vision.TrackedVision.test_two_boundaries_need_matching_prediction) ... skipped 'OpenCV is not installed on this Windows host; run on the Pi'
+
+----------------------------------------------------------------------
+Ran 19 tests in 6.686s
+
+OK (skipped=3)
