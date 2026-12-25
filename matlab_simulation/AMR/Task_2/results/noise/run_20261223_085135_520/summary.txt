@@ -1,0 +1,11 @@
+Task 2
+Mode noise
+Seed 443
+Finished true
+Seconds 82.1
+True final pose [x y yaw] [10.001552 -0.0012821501 -0.00017086251]
+Estimated final pose [x y yaw] [10.000358 0.0071890313 -0.00078958362]
+Collision false
+Outer violation (m) 0
+Final position estimation error (m) 0.0085549
+Lane changes 2

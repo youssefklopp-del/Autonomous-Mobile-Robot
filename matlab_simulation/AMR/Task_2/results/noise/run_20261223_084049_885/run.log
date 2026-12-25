@@ -1,0 +1,24 @@
+TASK 2 | mode=noise | seed=443
+PROGRESS | NOISE | t=0.00 s | x_est=0.000/10.00 m | y_est=+0.000 m | ultrasonic=Inf m | cmd=0.160 | applied=0.161 | changes=0 | state=1
+PROGRESS | NOISE | t=5.00 s | x_est=0.793/10.00 m | y_est=-0.001 m | ultrasonic=Inf m | cmd=0.160 | applied=0.160 | changes=0 | state=1
+PROGRESS | NOISE | t=10.00 s | x_est=1.587/10.00 m | y_est=-0.000 m | ultrasonic=Inf m | cmd=0.160 | applied=0.159 | changes=0 | state=1
+PROGRESS | NOISE | t=15.00 s | x_est=2.388/10.00 m | y_est=+0.000 m | ultrasonic=1.290 m | cmd=0.160 | applied=0.159 | changes=0 | state=1
+OBSTACLE 1 DETECTED | ultrasonic=0.747 m | x_est=2.927 m | changing LEFT
+PROGRESS | NOISE | t=20.00 s | x_est=3.100/10.00 m | y_est=+0.053 m | ultrasonic=Inf m | cmd=0.110 | applied=0.113 | changes=0 | state=2
+PROGRESS | NOISE | t=25.00 s | x_est=3.547/10.00 m | y_est=+0.375 m | ultrasonic=Inf m | cmd=0.110 | applied=0.112 | changes=0 | state=2
+LANE CHANGE 1 COMPLETE | x_est=3.712 m | y_est=+0.421 m
+PROGRESS | NOISE | t=30.00 s | x_est=4.261/10.00 m | y_est=+0.420 m | ultrasonic=Inf m | cmd=0.160 | applied=0.158 | changes=1 | state=3
+PROGRESS | NOISE | t=35.00 s | x_est=5.063/10.00 m | y_est=+0.423 m | ultrasonic=Inf m | cmd=0.160 | applied=0.160 | changes=1 | state=3
+PROGRESS | NOISE | t=40.00 s | x_est=5.864/10.00 m | y_est=+0.425 m | ultrasonic=1.819 m | cmd=0.160 | applied=0.158 | changes=1 | state=3
+PROGRESS | NOISE | t=45.00 s | x_est=6.661/10.00 m | y_est=+0.427 m | ultrasonic=1.020 m | cmd=0.160 | applied=0.159 | changes=1 | state=3
+OBSTACLE 2 DETECTED | ultrasonic=0.757 m | x_est=6.921 m | changing RIGHT
+PROGRESS | NOISE | t=50.00 s | x_est=7.247/10.00 m | y_est=+0.266 m | ultrasonic=Inf m | cmd=0.110 | applied=0.109 | changes=1 | state=4
+LANE CHANGE 2 COMPLETE | x_est=7.703 m | y_est=-0.000 m
+PROGRESS | NOISE | t=55.00 s | x_est=7.713/10.00 m | y_est=-0.000 m | ultrasonic=Inf m | cmd=0.100 | applied=0.098 | changes=2 | state=5
+PROGRESS | NOISE | t=60.00 s | x_est=8.215/10.00 m | y_est=+0.005 m | ultrasonic=Inf m | cmd=0.100 | applied=0.097 | changes=2 | state=5
+PROGRESS | NOISE | t=65.00 s | x_est=8.716/10.00 m | y_est=+0.007 m | ultrasonic=Inf m | cmd=0.100 | applied=0.103 | changes=2 | state=5
+PROGRESS | NOISE | t=70.00 s | x_est=9.211/10.00 m | y_est=+0.007 m | ultrasonic=Inf m | cmd=0.100 | applied=0.099 | changes=2 | state=5
+RIGHT LANE IMAGE LOST | x_est=9.368 m | heading hold
+PROGRESS | NOISE | t=75.00 s | x_est=9.630/10.00 m | y_est=+0.008 m | ultrasonic=Inf m | cmd=0.075 | applied=0.071 | changes=2 | state=8
+PROGRESS | NOISE | t=80.00 s | x_est=9.954/10.00 m | y_est=+0.007 m | ultrasonic=Inf m | cmd=0.026 | applied=0.023 | changes=2 | state=8
+Finished=1 | mode=noise | t=82.10 s | x_true=10.002 m | y_true=-0.001 m | changes=2 | collision=0 | outside=0.0000 m

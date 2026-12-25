@@ -1,0 +1,17 @@
+TASK 1 | mode=noise | seed=443
+PROGRESS | NOISE | t=0.00 s | x_est=0.000/10.00 m | v_true=0.000 | v_measured=0.001 | cmd=0.243 | applied=0.243 | rows=40 | state=1
+PROGRESS | NOISE | t=5.00 s | x_est=0.889/10.00 m | v_true=0.179 | v_measured=0.179 | cmd=0.180 | applied=0.179 | rows=40 | state=1
+PROGRESS | NOISE | t=10.00 s | x_est=1.783/10.00 m | v_true=0.180 | v_measured=0.179 | cmd=0.180 | applied=0.179 | rows=40 | state=1
+PROGRESS | NOISE | t=15.00 s | x_est=2.679/10.00 m | v_true=0.178 | v_measured=0.179 | cmd=0.179 | applied=0.178 | rows=40 | state=1
+PROGRESS | NOISE | t=20.00 s | x_est=3.578/10.00 m | v_true=0.179 | v_measured=0.178 | cmd=0.178 | applied=0.181 | rows=40 | state=1
+PROGRESS | NOISE | t=25.00 s | x_est=4.475/10.00 m | v_true=0.182 | v_measured=0.182 | cmd=0.177 | applied=0.179 | rows=40 | state=1
+PROGRESS | NOISE | t=30.00 s | x_est=5.373/10.00 m | v_true=0.177 | v_measured=0.177 | cmd=0.180 | applied=0.178 | rows=40 | state=1
+PROGRESS | NOISE | t=35.00 s | x_est=6.272/10.00 m | v_true=0.180 | v_measured=0.180 | cmd=0.180 | applied=0.180 | rows=40 | state=1
+PROGRESS | NOISE | t=40.00 s | x_est=7.169/10.00 m | v_true=0.179 | v_measured=0.179 | cmd=0.179 | applied=0.177 | rows=40 | state=1
+PROGRESS | NOISE | t=45.00 s | x_est=8.065/10.00 m | v_true=0.179 | v_measured=0.180 | cmd=0.180 | applied=0.179 | rows=40 | state=1
+Tape end visually confirmed at 8.636 m
+PROGRESS | NOISE | t=50.00 s | x_est=8.818/10.00 m | v_true=0.097 | v_measured=0.099 | cmd=0.100 | applied=0.099 | rows=31 | state=1
+PROGRESS | NOISE | t=55.00 s | x_est=9.317/10.00 m | v_true=0.099 | v_measured=0.100 | cmd=0.100 | applied=0.098 | rows=7 | state=1
+Camera-to-heading transition at 9.367 m; 0.633 m remaining
+PROGRESS | NOISE | t=60.00 s | x_est=9.819/10.00 m | v_true=0.098 | v_measured=0.097 | cmd=0.101 | applied=0.098 | rows=0 | state=2
+Finished=1 | mode=noise | t=63.00 s | x_true=10.001 m | x_est=10.000 m | max center error=0.0012 m | outside=0.0000 m
