@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<robot name="amr" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find amr_description)/urdf/amr_properties.xacro"/>
+  <xacro:include filename="$(find amr_description)/urdf/amr_materials.xacro"/>
+  <xacro:include filename="$(find amr_description)/urdf/amr_wheels.xacro"/>
+  <xacro:include filename="$(find amr_description)/urdf/amr_sensors.xacro"/>
+  <link name="base_footprint"/>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.048203161717 -0.00140585772163 0.0313558834054" rpy="0 0 0"/>
+      <mass value="2.40890092384"/>
+      <inertia ixx="0.0113898660134" ixy="0.000309833095523" ixz="0.000768482453078" iyy="0.0161796669381" iyz="-0.000175750726711" izz="0.0202114758201"/>
+    </inertial>
+    <visual name="left_motor">
+      <origin xyz="0 0.0598 0" rpy="-1.57079632679 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/01_Dcmotor.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="left_ga25_bracket">
+      <origin xyz="0 0.08225 -0.016" rpy="0 0 -1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/03_GA25_L-bracket.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="right_motor">
+      <origin xyz="0 -0.0598 0" rpy="-1.57079632679 0 3.14159265359"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/01_Dcmotor.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="right_ga25_bracket">
+      <origin xyz="0 -0.08225 -0.016" rpy="0 0 1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/03_GA25_L-bracket.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="ball_riser_1">
+      <origin xyz="0.147 -0.042 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/04_BPlus_Bridge_Riser.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="ball_riser_1">
+      <origin xyz="0.147 0.042 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/04_BPlus_Bridge_Riser.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="removable_ball_bridge">
+      <origin xyz="0.147 0 -0.0123375" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/08_P4_A_Ball_Bridge.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="usb_power_bank_removable_cradle">
+      <origin xyz="-0.013 0 0.0135" rpy="0 0 1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/09_P4_A_Power_Bank_Cradle.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="bank_cradle_pillar_1">
+      <origin xyz="0.018 -0.057 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/10_Spacer_7x29p5_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="bank_cradle_pillar_2">
+      <origin xyz="-0.044 -0.057 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/10_Spacer_7x29p5_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="bank_cradle_pillar_3">
+      <origin xyz="0.018 0.057 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/10_Spacer_7x29p5_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="bank_cradle_pillar_4">
+      <origin xyz="-0.044 0.057 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/10_Spacer_7x29p5_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="raspberry_pi_power_bank_mass_override">
+      <origin xyz="0.0215 -0.075 0.016" rpy="0 0 1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/11_Power_Bank_Active_Mass.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_removable_cradle">
+      <origin xyz="0.103 0 -0.008" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/12_P41_Motor_Battery_Cradle.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_430_g_cad">
+      <origin xyz="0.063 -0.0475 -0.0055" rpy="-1.57079632679 -1.57079632679 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/13_Motor_Battery_Updated.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="l298n_h_bridge">
+      <origin xyz="0.0966097321587 -0.0798481275356 -0.016" rpy="1.57079632679 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/14_L298N_Motor_Driver.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="xl4005_motor_regulator">
+      <origin xyz="0.15533148125 -0.0776741221701 -0.05925" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/15_XL4005_MODELO_3D_1.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_cradle_pillar_1">
+      <origin xyz="0.073 -0.031 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/17_Spacer_8x8_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_cradle_pillar_2">
+      <origin xyz="0.073 0.031 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/17_Spacer_8x8_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_cradle_pillar_3">
+      <origin xyz="0.116 -0.031 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/17_Spacer_8x8_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="motor_battery_cradle_pillar_4">
+      <origin xyz="0.116 0.031 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/17_Spacer_8x8_bore3p3.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="rear_lift_off_electronics_tray">
+      <origin xyz="-0.000233575567124 0.00275164501473 -0.006" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/18_Top_A_Rear_ESP_Tray.iam.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="front_lift_off_electronics_tray">
+      <origin xyz="0.197685905 -0.000355044313772 -0.005" rpy="0 0 -3.14159265359"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/19_Top_A_Front_Charge_Tray.iam.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="adjustable_imu_carrier">
+      <origin xyz="0.051522 -0.001887 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/21_P43_10_Horizontal_IMU_Slotted_Carrier.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="charge_module_1">
+      <origin xyz="0.102374898001 0.062929105144 -0.014" rpy="3.14159265359 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/22_charge_module.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <visual name="jh_pi5_case_01_1">
+      <origin xyz="0.102899163059 -0.00153131687928 0.0855" rpy="1.57079632679 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/23_JH_PI5_case_01.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="body_gray"/>
+    </visual>
+    <collision name="grounded_lower_chassis">
+      <origin xyz="0.063 0 -0.01725" rpy="0 0 0"/>
+      <geometry><box size="0.266 0.24 0.0025"/></geometry>
+    </collision>
+    <collision name="front_1">
+      <origin xyz="0.1615 0 0.034" rpy="0 0 0"/>
+      <geometry><box size="0.069 0.24 0.1"/></geometry>
+    </collision>
+    <collision name="back_1">
+      <origin xyz="-0.00734628447123 0 0.0481979189843" rpy="0 0 0"/>
+      <geometry><box size="0.125307431058 0.189569835017 0.128395837969"/></geometry>
+    </collision>
+    <collision name="sides_1">
+      <origin xyz="0.0875458235129 -0.099 0.0481979252412" rpy="0 0 0"/>
+      <geometry><box size="0.118908352974 0.042 0.128395850482"/></geometry>
+    </collision>
+    <collision name="sides2_1">
+      <origin xyz="0.086052319192 0.0975 0.0481979252412" rpy="0 0 0"/>
+      <geometry><box size="0.121895361616 0.045 0.128395850482"/></geometry>
+    </collision>
+    <collision name="roof_1">
+      <origin xyz="0.0385 0 0.114395850482" rpy="0 0 0"/>
+      <geometry><box size="0.217 0.193335373977 0.004"/></geometry>
+    </collision>
+  </link>
+  <link name="body_panels_visual">
+    <visual name="grounded_lower_chassis">
+      <origin xyz="0 0 -0.0185" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/20_P5_Deck_With_Panel_Anchors.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="petrol_blue"/>
+    </visual>
+    <visual name="front_1">
+      <origin xyz="0.191 -0.071 -0.016" rpy="1.57079632679 0 1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/25_Front.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="petrol_blue"/>
+    </visual>
+    <visual name="back_1">
+      <origin xyz="-0.066 0.0698271266203 -0.016" rpy="1.57079632679 0 -1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/26_back.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="petrol_blue"/>
+    </visual>
+    <visual name="sides_1">
+      <origin xyz="0.063 -0.117 -0.016" rpy="1.57079632679 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/27_sides.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="petrol_blue"/>
+    </visual>
+    <visual name="sides2_1">
+      <origin xyz="0.147 0.117 -0.016" rpy="1.57079632679 0 3.14159265359"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/28_sides2.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="petrol_blue"/>
+    </visual>
+  </link>
+  <joint name="body_panels_visual_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="body_panels_visual"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="roof_visual">
+    <visual name="roof_1">
+      <origin xyz="-0.070634 -0.0963323130115 0.116395850482" rpy="3.14159265359 0 1.57079632679"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/29_roof.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="roof_gray"/>
+    </visual>
+  </link>
+  <joint name="roof_visual_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="roof_visual"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <link name="camera_mount_visual">
+    <visual name="one_piece_camera_holder">
+      <origin xyz="0 0 -0.016" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/24_Camera_Holder_OnePiece.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="sensor_black"/>
+    </visual>
+  </link>
+  <joint name="camera_mount_visual_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_mount_visual"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="base_footprint_joint" type="fixed"><parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 0.0425" rpy="0 0 0"/></joint>
+  <link name="ball_transfer_link">
+    <inertial>
+      <origin xyz="0 -0.0132354158783 7.61107633399e-12" rpy="0 0 0"/>
+      <mass value="0.0143154008971"/>
+      <inertia ixx="2.25340915376e-06" ixy="0" ixz="0" iyy="2.68041410188e-06" iyz="0" izz="2.08271719882e-06"/>
+    </inertial>
+    <visual name="front_ball_transfer">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/05_Flange-Mount_Ball_Transfer.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="steel"/>
+    </visual>
+    <collision><origin xyz="0 -0.0167005 0" rpy="0 0 0"/><geometry><sphere radius="0.0127"/></geometry></collision>
+  </link>
+  <joint name="ball_transfer_joint" type="fixed"><parent link="base_link"/><child link="ball_transfer_link"/><origin xyz="0.147 0 -0.0130995" rpy="1.57079632679 0 0"/></joint>
+</robot>

@@ -1,0 +1,232 @@
+[INFO] [launch]: All log files can be found below /home/makarioussafa/.ros/log/2026-12-23-04-22-28-004561-MakariousSafa118-3857
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [3862]
+[INFO] [gazebo-2]: process started with pid [3863]
+[INFO] [parameter_bridge-3]: process started with pid [3864]
+[INFO] [ultrasonic_simulator.py-4]: process started with pid [3866]
+[INFO] [create-5]: process started with pid [3867]
+[INFO] [rviz2-6]: process started with pid [3868]
+[INFO] [task2_lane_vision.py-7]: process started with pid [3869]
+[INFO] [task2_controller.py-8]: process started with pid [3870]
+[robot_state_publisher-1] [INFO] [1797992548.455297253] [robot_state_publisher]: Robot initialized
+[create-5] [INFO] [1797992548.462793644] [ros_gz_sim]: Requesting list of world names.
+[rviz2-6] [INFO] [1797992548.633285091] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-6] [INFO] [1797992548.633527445] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-6] [INFO] [1797992548.682345410] [rviz2]: Stereo is NOT SUPPORTED
+[ultrasonic_simulator.py-4] [INFO] [1797992548.868783220] [ultrasonic_simulator]: ULTRASONIC | range=0.03..2.00 m | cone=15.0 deg | output=/ultrasonic/range | frame=ultrasonic_link
+[rviz2-6] [INFO] [1797992548.881469138] [rviz2]: Stereo is NOT SUPPORTED
+[gazebo-2] [1;32m[Msg] [0m[1;32mReceived world [[0m[1;32m/home/makarioussafa/ros2_ws/install/amr_gazebo/share/amr_gazebo/worlds/task2_two_lane.world[0m[1;32m] from the GUI.[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.10.0[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/home/makarioussafa/ros2_ws/install/amr_gazebo/share/amr_gazebo/worlds/task2_two_lane.world[0m[1;32m].[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/default[0m[1;32m/control], [[0m[1;32m/world/default[0m[1;32m/control/state] and [[0m[1;32m/world/default[0m[1;32m/playback/control][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[create-5] [INFO] [1797992549.196043330] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[create-5] [INFO] [1797992549.208664402] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-5]: process has finished cleanly [pid 3867]
+[parameter_bridge-3] [INFO] [1797992549.479335601] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.481688548] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.486869441] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.489438119] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.492179067] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.496398514] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.498716590] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.500146906] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992549.501895772] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ultrasonic/echo/points (gz.msgs.PointCloudPacked) -> /ultrasonic/echo/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[gazebo-2] [1;32m[Msg] [0m[[1;32m[Msg] [0m[1;32mGazebo Sim GUI    v[0m[1;32m8.10.0[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading config [[0m[1;32m/home/makarioussafa/.gz/sim/8/gui.config[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32m3D View[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMinimalScene[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMinimalScene.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity Context Menu[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityContextMenuPlugin[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityContextMenuPlugin.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScene Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mGzSceneManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libGzSceneManager.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view controller topic advertised on [[0m[1;32m/gui/camera/view_control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera reference visual topic advertised on [[0m[1;32m/gui/camera/view_control/reference_visual[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view control sensitivity advertised on [[0m[1;32m/gui/camera/view_control/sensitivity[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mInteractive view control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mInteractiveViewControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libInteractiveViewControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCamera tracking[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCameraTracking[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libCameraTracking.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mMarker Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMarkerManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMarkerManager.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSelect entities[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSelectEntities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSelectEntities.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSpawn[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSpawn[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSpawn.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as transparent service on [[0m[1;32m/gui/view/transparent[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as wireframes service on [[0m[1;32m/gui/view/wireframes[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView center of mass service on [[0m[1;32m/gui/view/com[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView inertia service on [[0m[1;32m/gui/view/inertia[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView collisions service on [[0m[1;32m/gui/view/collisions[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView joints service on [[0m[1;32m/gui/view/joints[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView frames service on [[0m[1;32m/gui/view/frames[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mVisualization capabilities[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mVisualizationCapabilities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libVisualizationCapabilities.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing world control service [[0m[1;32m/world/default/control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld stats[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldStats[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldStats.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mShapes[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mShapes[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libShapes.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mLights[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mLights[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libLights.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mTransform control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mTransformControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libTransformControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mScreenshot service on [[0m[1;32m/gui/screenshot[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScreenshot[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mScreenshot[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libScreenshot.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCopy/Paste[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCopyPaste[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libCopyPaste.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mComponent inspector[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mComponentInspector[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libComponentInspector.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;33m[GUI] [Wrn] [Application.cc:908] [0m[1;33m[QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"[0m[1;33m[0m
+[gazebo-2] [1;33m[GUI] [Wrn] [Ogre2RenderTarget.cc:668] [0m[1;33mAnti-aliasing level of '[0m[1;33m[0m[1;33m' [0m[1;33mis not supported; valid FSAA levels are: [0m[1;33m[ 0 4 ][0m[1;33m. Setting to 1[0m[1;33m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topi1;32mWorld [[0m[1;32mdefault[0m[1;32m] initialized with [[0m[1;32m1ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="front_ultrasonic"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] c on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity tree[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityTree[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityTree.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing server control service [[0m[1;32m/server_control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to service on [[0m[1;32m/gui/move_to[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow service on [[0m[1;32m/gui/follow[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking topic on [[0m[1;32m/gui/track[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking status topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to pose service on [[0m[1;32m/gui/move_to/pose[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera pose topic advertised on [[0m[1;32m/gui/camera/pose[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow offset service on [[0m[1;32m/gui/follow/offset[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L674]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<data-string>:L681]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="front_ultrasonic"]/gz_frame_id:<data-string>:L710]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[parameter_bridge-3] [INFO] [1797992552.082641686] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[task2_controller.py-8] [WARN] [1797992552.108827434] [task2_controller]: Waiting for fresh camera
+[task2_controller.py-8] [INFO] [1797992552.161088552] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=-0.00/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=-0.00 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992553.605587969] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.15/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992555.075055665] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.31/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992556.484868473] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.48/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992557.808086053] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.64/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992559.124855497] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.80/10.00 m | y_track=-0.000 m | y_odom=-0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992560.466381407] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=0.96/10.00 m | y_track=-0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992561.760241521] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.12/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992563.097136257] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.28/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992564.478159364] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.44/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[rviz2-6] [INFO] [1797992565.657483984] [rviz2]: Message Filter dropping message: frame 'ultrasonic_link' at time 0.002 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[task2_controller.py-8] [INFO] [1797992565.891441104] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.60/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992567.191907003] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.76/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.926 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992568.513528545] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=1.92/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.766 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992569.802445917] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.08/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.606 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992569.815570717] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.24/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.446 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992571.092348103] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.41/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.286 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992572.495625065] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.57/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.118 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992573.773122175] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.73/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=0.958 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992575.047474899] [task2_controller]: PROGRESS | state=FOLLOW | changes=0 | x_track=2.89/10.00 m | y_track=+0.000 m | y_odom=+0.000 m | yaw_imu=+0.0 deg | v=0.16 | cmd_v=0.16 | ultrasonic=0.798 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992575.385454110] [task2_controller]: OBSTACLE 1 DETECTED | ultrasonic=0.758 m | x=2.931 m | changing LEFT
+[task2_controller.py-8] [INFO] [1797992576.349674702] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.02/10.00 m | y_track=+0.012 m | y_odom=+0.012 m | yaw_imu=+18.3 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=near=+0.639,far=+0.358
+[task2_controller.py-8] [INFO] [1797992577.671235792] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.11/10.00 m | y_track=+0.060 m | y_odom=+0.054 m | yaw_imu=+31.0 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=near=+0.011,far=-0.563
+[task2_controller.py-8] [INFO] [1797992579.024606388] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.21/10.00 m | y_track=+0.121 m | y_odom=+0.108 m | yaw_imu=+36.3 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992580.319109209] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.29/10.00 m | y_track=+0.188 m | y_odom=+0.168 m | yaw_imu=+38.4 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992581.627535586] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.38/10.00 m | y_track=+0.257 m | y_odom=+0.228 m | yaw_imu=+38.0 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992582.940405763] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.47/10.00 m | y_track=+0.322 m | y_odom=+0.285 m | yaw_imu=+34.5 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992584.212038182] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.56/10.00 m | y_track=+0.379 m | y_odom=+0.335 m | yaw_imu=+26.2 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992585.509014220] [task2_controller]: PROGRESS | state=SHIFT | changes=0 | x_track=3.67/10.00 m | y_track=+0.414 m | y_odom=+0.367 m | yaw_imu=+9.8 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=near=-0.698,far=-0.938
+[task2_controller.py-8] [INFO] [1797992586.044052948] [task2_controller]: LANE CHANGE 1 COMPLETE | x=3.715 m | y_track=+0.418 m
+[task2_controller.py-8] [INFO] [1797992586.850001366] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=3.80/10.00 m | y_track=+0.417 m | y_odom=+0.368 m | yaw_imu=+0.3 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.016,far=+0.013
+[task2_controller.py-8] [INFO] [1797992588.134122751] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=3.96/10.00 m | y_track=+0.418 m | y_odom=+0.367 m | yaw_imu=+0.4 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.006
+[task2_controller.py-8] [INFO] [1797992589.426787661] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.12/10.00 m | y_track=+0.419 m | y_odom=+0.365 m | yaw_imu=+0.4 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.005
+[task2_controller.py-8] [INFO] [1797992590.693657190] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.28/10.00 m | y_track=+0.420 m | y_odom=+0.364 m | yaw_imu=+0.3 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.005
+[task2_controller.py-8] [INFO] [1797992591.980200787] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.44/10.00 m | y_track=+0.421 m | y_odom=+0.362 m | yaw_imu=+0.3 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.002,far=-0.003
+[task2_controller.py-8] [INFO] [1797992593.234841046] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.60/10.00 m | y_track=+0.422 m | y_odom=+0.361 m | yaw_imu=+0.3 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.003
+[task2_controller.py-8] [INFO] [1797992594.480340034] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.76/10.00 m | y_track=+0.423 m | y_odom=+0.359 m | yaw_imu=+0.3 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.002
+[task2_controller.py-8] [INFO] [1797992595.750445748] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=4.92/10.00 m | y_track=+0.423 m | y_odom=+0.357 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.001,far=+0.000
+[task2_controller.py-8] [INFO] [1797992597.007810078] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.08/10.00 m | y_track=+0.424 m | y_odom=+0.355 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.002
+[task2_controller.py-8] [INFO] [1797992598.283478760] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.24/10.00 m | y_track=+0.425 m | y_odom=+0.354 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.001
+[task2_controller.py-8] [INFO] [1797992599.566741016] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.40/10.00 m | y_track=+0.425 m | y_odom=+0.352 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=-0.001
+[task2_controller.py-8] [INFO] [1797992600.821638070] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.56/10.00 m | y_track=+0.426 m | y_odom=+0.350 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=clear/inf | vision=near=+0.000,far=-0.002
+[task2_controller.py-8] [INFO] [1797992600.752423467] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.72/10.00 m | y_track=+0.426 m | y_odom=+0.348 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.969 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992602.010444389] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=5.88/10.00 m | y_track=+0.427 m | y_odom=+0.346 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.809 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992603.291269135] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.04/10.00 m | y_track=+0.427 m | y_odom=+0.344 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.649 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992604.563768375] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.20/10.00 m | y_track=+0.428 m | y_odom=+0.342 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.489 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992605.815753212] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.36/10.00 m | y_track=+0.429 m | y_odom=+0.341 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.329 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992607.119305912] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.52/10.00 m | y_track=+0.429 m | y_odom=+0.339 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.169 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992608.384719942] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.68/10.00 m | y_track=+0.430 m | y_odom=+0.337 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=1.009 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992609.651593227] [task2_controller]: PROGRESS | state=FOLLOW | changes=1 | x_track=6.84/10.00 m | y_track=+0.430 m | y_odom=+0.335 m | yaw_imu=+0.2 deg | v=0.16 | cmd_v=0.16 | ultrasonic=0.849 m | vision=near=+0.000,far=+0.000
+[task2_controller.py-8] [INFO] [1797992610.412051049] [task2_controller]: OBSTACLE 2 DETECTED | ultrasonic=0.753 m | x=6.940 m | changing RIGHT
+[task2_controller.py-8] [INFO] [1797992610.930440130] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=6.99/10.00 m | y_track=+0.427 m | y_odom=+0.329 m | yaw_imu=-11.2 deg | v=0.11 | cmd_v=0.11 | ultrasonic=0.713 m | vision=near=+0.715,far=+0.941
+[task2_controller.py-8] [INFO] [1797992612.207462962] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.09/10.00 m | y_track=+0.388 m | y_odom=+0.293 m | yaw_imu=-28.1 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=near=-0.135,far=+0.528
+[task2_controller.py-8] [INFO] [1797992613.506487826] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.18/10.00 m | y_track=+0.330 m | y_odom=+0.241 m | yaw_imu=-35.2 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992614.787169813] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.27/10.00 m | y_track=+0.263 m | y_odom=+0.182 m | yaw_imu=-38.5 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992616.078592642] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.35/10.00 m | y_track=+0.194 m | y_odom=+0.120 m | yaw_imu=-39.1 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992617.380972300] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.44/10.00 m | y_track=+0.126 m | y_odom=+0.060 m | yaw_imu=-36.9 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992618.674080349] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.53/10.00 m | y_track=+0.064 m | y_odom=+0.004 m | yaw_imu=-30.8 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992619.987036162] [task2_controller]: PROGRESS | state=SHIFT | changes=1 | x_track=7.63/10.00 m | y_track=+0.017 m | y_odom=-0.038 m | yaw_imu=-17.9 deg | v=0.11 | cmd_v=0.11 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992621.056506173] [task2_controller]: LANE CHANGE 2 COMPLETE | x=7.724 m | y_track=+0.002 m
+[task2_controller.py-8] [INFO] [1797992621.260466112] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=7.74/10.00 m | y_track=+0.002 m | y_odom=-0.053 m | yaw_imu=+1.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=-0.021,far=-0.073
+[task2_controller.py-8] [INFO] [1797992622.522134277] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=7.84/10.00 m | y_track=+0.004 m | y_odom=-0.053 m | yaw_imu=+0.7 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.008,far=-0.014
+[task2_controller.py-8] [INFO] [1797992623.867836061] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=7.94/10.00 m | y_track=+0.005 m | y_odom=-0.053 m | yaw_imu=+0.6 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.008,far=-0.012
+[task2_controller.py-8] [INFO] [1797992625.265513896] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.04/10.00 m | y_track=+0.006 m | y_odom=-0.054 m | yaw_imu=+0.5 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.007,far=-0.010
+[task2_controller.py-8] [INFO] [1797992626.577227709] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.14/10.00 m | y_track=+0.007 m | y_odom=-0.055 m | yaw_imu=+0.5 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.006,far=-0.009
+[task2_controller.py-8] [INFO] [1797992627.851745019] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.24/10.00 m | y_track=+0.008 m | y_odom=-0.055 m | yaw_imu=+0.5 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.005,far=-0.007
+[task2_controller.py-8] [INFO] [1797992629.147314062] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.34/10.00 m | y_track=+0.008 m | y_odom=-0.056 m | yaw_imu=+0.4 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.006
+[task2_controller.py-8] [INFO] [1797992630.481112440] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.44/10.00 m | y_track=+0.009 m | y_odom=-0.057 m | yaw_imu=+0.4 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.005
+[task2_controller.py-8] [INFO] [1797992631.808152385] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.54/10.00 m | y_track=+0.010 m | y_odom=-0.058 m | yaw_imu=+0.3 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.002,far=-0.005
+[task2_controller.py-8] [INFO] [1797992631.839127972] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.64/10.00 m | y_track=+0.010 m | y_odom=-0.059 m | yaw_imu=+0.3 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.003,far=-0.005
+[task2_controller.py-8] [INFO] [1797992633.170433814] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.74/10.00 m | y_track=+0.011 m | y_odom=-0.060 m | yaw_imu=+0.3 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.002,far=-0.004
+[task2_controller.py-8] [INFO] [1797992634.495446515] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.84/10.00 m | y_track=+0.011 m | y_odom=-0.061 m | yaw_imu=+0.3 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.001
+[task2_controller.py-8] [INFO] [1797992635.836302225] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=8.94/10.00 m | y_track=+0.012 m | y_odom=-0.062 m | yaw_imu=+0.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.001
+[task2_controller.py-8] [INFO] [1797992637.156207715] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=9.04/10.00 m | y_track=+0.012 m | y_odom=-0.063 m | yaw_imu=+0.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.001,far=-0.003
+[task2_controller.py-8] [INFO] [1797992638.466661652] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=9.14/10.00 m | y_track=+0.012 m | y_odom=-0.064 m | yaw_imu=+0.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.000,far=-0.001
+[task2_controller.py-8] [INFO] [1797992639.760686252] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=9.24/10.00 m | y_track=+0.013 m | y_odom=-0.065 m | yaw_imu=+0.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.000,far=-0.001
+[task2_controller.py-8] [INFO] [1797992641.022366142] [task2_controller]: PROGRESS | state=FOLLOW | changes=2 | x_track=9.34/10.00 m | y_track=+0.013 m | y_odom=-0.066 m | yaw_imu=+0.2 deg | v=0.10 | cmd_v=0.10 | ultrasonic=clear/inf | vision=near=+0.000,far=-0.001
+[task2_controller.py-8] [INFO] [1797992642.146873539] [task2_controller]: RIGHT LANE IMAGE LOST | x=9.429 m | last centered at 9.423 m | IMU heading hold
+[task2_controller.py-8] [INFO] [1797992642.344580065] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.44/10.00 m | y_track=+0.013 m | y_odom=-0.067 m | yaw_imu=+0.1 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992643.673383450] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.52/10.00 m | y_track=+0.013 m | y_odom=-0.068 m | yaw_imu=+0.0 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992644.987273106] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.59/10.00 m | y_track=+0.013 m | y_odom=-0.069 m | yaw_imu=+0.0 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992646.249021967] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.67/10.00 m | y_track=+0.013 m | y_odom=-0.070 m | yaw_imu=+0.0 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992647.503207831] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.74/10.00 m | y_track=+0.013 m | y_odom=-0.072 m | yaw_imu=+0.0 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992648.748508566] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.82/10.00 m | y_track=+0.013 m | y_odom=-0.073 m | yaw_imu=+0.0 deg | v=0.07 | cmd_v=0.07 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992649.992746929] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.89/10.00 m | y_track=+0.013 m | y_odom=-0.074 m | yaw_imu=+0.0 deg | v=0.06 | cmd_v=0.06 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992651.279704867] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.94/10.00 m | y_track=+0.013 m | y_odom=-0.074 m | yaw_imu=+0.0 deg | v=0.04 | cmd_v=0.03 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992652.579055690] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.97/10.00 m | y_track=+0.013 m | y_odom=-0.075 m | yaw_imu=+0.0 deg | v=0.02 | cmd_v=0.03 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992653.861071653] [task2_controller]: PROGRESS | state=FINISH_STRAIGHT | changes=2 | x_track=9.99/10.00 m | y_track=+0.013 m | y_odom=-0.075 m | yaw_imu=+0.0 deg | v=0.02 | cmd_v=0.03 | ultrasonic=clear/inf | vision=no lane
+[task2_controller.py-8] [INFO] [1797992654.450165348] [task2_controller]: FINISHED | x_track=10.000 m | y_track=+0.013 m | yaw_imu=+0.00 deg | time=81.70 s | changes=2

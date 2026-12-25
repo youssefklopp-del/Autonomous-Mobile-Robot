@@ -1,0 +1,244 @@
+[INFO] [launch]: All log files can be found below /home/makarioussafa/.ros/log/2026-12-23-04-27-46-704383-MakariousSafa118-954
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [960]
+[INFO] [gazebo-2]: process started with pid [961]
+[INFO] [parameter_bridge-3]: process started with pid [962]
+[INFO] [ultrasonic_simulator.py-4]: process started with pid [964]
+[INFO] [simulation_noise.py-5]: process started with pid [965]
+[INFO] [create-6]: process started with pid [966]
+[INFO] [rviz2-7]: process started with pid [967]
+[INFO] [lane_detection.py-8]: process started with pid [968]
+[INFO] [lane_controller.py-9]: process started with pid [969]
+[create-6] [INFO] [1797992867.391082497] [ros_gz_sim]: Requesting list of world names.
+[robot_state_publisher-1] [INFO] [1797992867.431761099] [robot_state_publisher]: Robot initialized
+[ultrasonic_simulator.py-4] [INFO] [1797992867.853597821] [ultrasonic_simulator]: ULTRASONIC | range=0.03..2.00 m | cone=15.0 deg | output=/ultrasonic/range | frame=ultrasonic_link
+[simulation_noise.py-5] [INFO] [1797992867.916509947] [simulation_noise]: NOISE ENABLED | seed=443 | motion_std=(0.002 m/s, 0.005 rad/s) | gyro_std=0.0015 rad/s | wheel_std=0.001 m/s | ultrasonic_std=0.005 m
+[rviz2-7] [INFO] [1797992867.951219641] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-7] [INFO] [1797992867.951427848] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-7] [INFO] [1797992868.035902487] [rviz2]: Stereo is NOT SUPPORTED
+[gazebo-2] [1;32m[Msg] [0m[1;32mReceived world [[0m[1;32m/home/makarioussafa/ros2_ws/install/amr_gazebo/share/amr_gazebo/worlds/task1_lane.world[0m[1;32m] from the GUI.[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.10.0[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/home/makarioussafa/ros2_ws/install/amr_gazebo/share/amr_gazebo/worlds/task1_lane.world[0m[1;32m].[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/default/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/default/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/default/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/default/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/default/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/default/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/default/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/default/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/default/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/default[0m[1;32m/control], [[0m[1;32m/world/default[0m[1;32m/control/state] and [[0m[1;32m/world/default[0m[1;32m/playback/control][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[rviz2-7] [INFO] [1797992868.269299509] [rviz2]: Stereo is NOT SUPPORTED
+[create-6] [INFO] [1797992868.307523460] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[create-6] [INFO] [1797992868.322768435] [ros_gz_sim]: Entity creation successful.
+[parameter_bridge-3] [INFO] [1797992868.421573633] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [create-6]: process has finished cleanly [pid 966]
+[parameter_bridge-3] [INFO] [1797992868.506439505] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.510393191] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.513517745] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.516946765] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.520263940] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.522304884] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.523969625] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797992868.525696828] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ultrasonic/echo/points (gz.msgs.PointCloudPacked) -> /ultrasonic/echo/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[gazebo-2] [1;32m[Msg] [0m[1;32mWor[1;32m[Msg] [0m[1;32mGazebo Sim GUI    v[0m[1;32m8.10.0[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading config [[0m[1;32m/home/makarioussafa/.gz/sim/8/gui.config[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32m3D View[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMinimalScene[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMinimalScene.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity Context Menu[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityContextMenuPlugin[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityContextMenuPlugin.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScene Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mGzSceneManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libGzSceneManager.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view controller topic advertised on [[0m[1;32m/gui/camera/view_control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera reference visual topic advertised on [[0m[1;32m/gui/camera/view_control/reference_visual[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view control sensitivity advertised on [[0m[1;32m/gui/camera/view_control/sensitivity[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mInteractive view control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mInteractiveViewControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libInteractiveViewControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCamera tracking[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCameraTracking[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libCameraTracking.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mMarker Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMarkerManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMarkerManager.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSelect entities[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSelectEntities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSelectEntities.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSpawn[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSpawn[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSpawn.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as transparent service on [[0m[1;32m/gui/view/transparent[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as wireframes service on [[0m[1;32m/gui/view/wireframes[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView center of mass service on [[0m[1;32m/gui/view/com[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView inertia service on [[0m[1;32m/gui/view/inertia[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView collisions service on [[0m[1;32m/gui/view/collisions[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView joints service on [[0m[1;32m/gui/view/joints[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView frames service on [[0m[1;32m/gui/view/frames[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mVisualization capabilities[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mVisualizationCapabilities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libVisualizationCapabilities.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing world control service [[0m[1;32m/world/default/control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/default/stats[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld stats[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldStats[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldStats.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mShapes[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mShapes[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libShapes.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mLights[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mLights[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libLights.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mTransform control[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mTransformControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libTransformControl.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mScreenshot service on [[0m[1;32m/gui/screenshot[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScreenshot[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mScreenshot[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libScreenshot.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCopy/Paste[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCopyPaste[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libCopyPaste.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mComponent inspector[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mComponentInspector[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libComponentInspector.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;33m[GUI] [Wrn] [Application.cc:908] [0m[1;33m[QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"[0m[1;33m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topild [[0m[1;32mdefault[0m[1;32m] initialized with [[0m[1;32m1ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/default[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gazebo-2] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="front_ultrasonic"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33m[GUI] [Wrn] [Ogre2RenderTarget.cc:668] [0m[1;33mAnti-aliasing level of '[0m[1;33m[0m[1;33m' [0m[1;33mis not supported; valid FSAA levels are: [0m[1;33m[ 0 4 ][0m[1;33m. Setting to 1[0m[1;33m[0m
+[gazebo-2] c on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity tree[0m[1;32m] to main window[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityTree[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityTree.so[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing server control service [[0m[1;32m/server_control[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to service on [[0m[1;32m/gui/move_to[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow service on [[0m[1;32m/gui/follow[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking topic on [[0m[1;32m/gui/track[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking status topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to pose service on [[0m[1;32m/gui/move_to/pose[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera pose topic advertised on [[0m[1;32m/gui/camera/pose[0m[1;32m][0m[1;32m[0m
+[gazebo-2] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow offset service on [[0m[1;32m/gui/follow/offset[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L674]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<data-string>:L681]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="front_ultrasonic"]/gz_frame_id:<data-string>:L710]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33m[Wrn] [Ogre2Camera.cc:423] [0m[1;33mOgre2Camera::SetVisibilityMask: Mask bits [0m[1;33mc0000000[0m[1;33m are set but will be ignored as they conflict with the [0m[1;33mreserved bits used internally by the ogre2 backend.[0m[1;33m[0m
+[parameter_bridge-3] [INFO] [1797992871.198521133] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[lane_controller.py-9] [INFO] [1797992871.225491873] [lane_controller]: Waiting for fresh data: camera
+[lane_controller.py-9] [INFO] [1797992871.226766129] [lane_controller]: PROGRESS | progress=0.00/10.00 m | left=10.00 m | v_odom=-0.00 m/s | cmd_v=0.00 m/s | cmd_w=+0.000 rad/s | vision=no fresh camera data | state=Waiting for fresh data: camera
+[lane_controller.py-9] [INFO] [1797992871.266077684] [lane_controller]: Following camera lane
+[simulation_noise.py-5] [INFO] [1797992871.342552966] [simulation_noise]: NOISE | v_req=0.2424 v_applied=0.2424 m/s | w_req=-0.0004 w_applied=-0.0009 rad/s | gyro_y_delta=+0.00130 rad/s | wheel_delta=-0.00007 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992872.546874417] [lane_controller]: PROGRESS | progress=0.15/10.00 m | left=9.85 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.002 rad/s | vision=near=-0.001, far=-0.003 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992873.886531826] [lane_controller]: PROGRESS | progress=0.33/10.00 m | left=9.67 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.006 rad/s | vision=near=+0.003, far=+0.006 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992874.026341489] [simulation_noise]: NOISE | v_req=0.1790 v_applied=0.1778 m/s | w_req=+0.0052 w_applied=+0.0034 rad/s | gyro_y_delta=-0.00007 rad/s | wheel_delta=+0.00020 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992875.244882373] [lane_controller]: PROGRESS | progress=0.51/10.00 m | left=9.49 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.003, far=+0.002 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992876.604339064] [lane_controller]: PROGRESS | progress=0.70/10.00 m | left=9.30 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992876.686811469] [simulation_noise]: NOISE | v_req=0.1780 v_applied=0.1800 m/s | w_req=+0.0009 w_applied=-0.0022 rad/s | gyro_y_delta=+0.00108 rad/s | wheel_delta=-0.00102 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992877.917940886] [lane_controller]: PROGRESS | progress=0.88/10.00 m | left=9.12 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.002 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992879.194497633] [lane_controller]: PROGRESS | progress=1.06/10.00 m | left=8.94 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.009 rad/s | vision=near=-0.006, far=-0.011 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992879.276045703] [simulation_noise]: NOISE | v_req=0.1785 v_applied=0.1785 m/s | w_req=-0.0091 w_applied=-0.0065 rad/s | gyro_y_delta=-0.00042 rad/s | wheel_delta=-0.00026 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992880.497171967] [lane_controller]: PROGRESS | progress=1.24/10.00 m | left=8.76 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.004 rad/s | vision=near=-0.002, far=-0.005 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992881.845068463] [lane_controller]: PROGRESS | progress=1.43/10.00 m | left=8.57 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.004 rad/s | vision=near=+0.002, far=+0.003 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992881.845100467] [simulation_noise]: NOISE | v_req=0.1799 v_applied=0.1836 m/s | w_req=+0.0016 w_applied=-0.0010 rad/s | gyro_y_delta=-0.00342 rad/s | wheel_delta=+0.00105 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992883.118876485] [lane_controller]: PROGRESS | progress=1.61/10.00 m | left=8.39 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.001 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[rviz2-7] [INFO] [1797992884.237854103] [rviz2]: Message Filter dropping message: frame 'ultrasonic_link' at time 0.002 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[lane_controller.py-9] [INFO] [1797992884.404712735] [lane_controller]: PROGRESS | progress=1.79/10.00 m | left=8.21 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.011 rad/s | vision=near=-0.007, far=-0.011 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992884.405087147] [simulation_noise]: NOISE | v_req=0.1776 v_applied=0.1789 m/s | w_req=-0.0109 w_applied=+0.0005 rad/s | gyro_y_delta=+0.00171 rad/s | wheel_delta=-0.00021 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992884.764949222] [lane_controller]: PROGRESS | progress=1.97/10.00 m | left=8.03 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992885.979080815] [lane_controller]: PROGRESS | progress=2.14/10.00 m | left=7.86 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.007 rad/s | vision=near=+0.004, far=+0.007 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992885.980026523] [simulation_noise]: NOISE | v_req=0.1790 v_applied=0.1803 m/s | w_req=+0.0057 w_applied=+0.0011 rad/s | gyro_y_delta=-0.00048 rad/s | wheel_delta=+0.00084 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992887.199032776] [lane_controller]: PROGRESS | progress=2.32/10.00 m | left=7.68 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.000 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992888.417089539] [lane_controller]: PROGRESS | progress=2.50/10.00 m | left=7.50 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.002 rad/s | vision=near=+0.003, far=+0.004 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992888.417555337] [simulation_noise]: NOISE | v_req=0.1789 v_applied=0.1788 m/s | w_req=+0.0044 w_applied=+0.0059 rad/s | gyro_y_delta=+0.00038 rad/s | wheel_delta=+0.00160 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992889.647459358] [lane_controller]: PROGRESS | progress=2.68/10.00 m | left=7.32 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.002, far=+0.002 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992890.901186823] [lane_controller]: PROGRESS | progress=2.86/10.00 m | left=7.14 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.005 rad/s | vision=near=+0.003, far=+0.006 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992890.901309950] [simulation_noise]: NOISE | v_req=0.1793 v_applied=0.1804 m/s | w_req=+0.0051 w_applied=+0.0025 rad/s | gyro_y_delta=-0.00053 rad/s | wheel_delta=-0.00097 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992892.118562564] [lane_controller]: PROGRESS | progress=3.04/10.00 m | left=6.96 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.006 rad/s | vision=near=-0.004, far=-0.007 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992893.380855773] [simulation_noise]: NOISE | v_req=0.1791 v_applied=0.1796 m/s | w_req=-0.0024 w_applied=+0.0031 rad/s | gyro_y_delta=+0.00212 rad/s | wheel_delta=-0.00094 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992893.380918508] [lane_controller]: PROGRESS | progress=3.22/10.00 m | left=6.78 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.002 rad/s | vision=near=-0.001, far=-0.002 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992894.668913610] [lane_controller]: PROGRESS | progress=3.40/10.00 m | left=6.60 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.005 rad/s | vision=near=-0.003, far=-0.006 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992895.937835890] [lane_controller]: PROGRESS | progress=3.58/10.00 m | left=6.42 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.007 rad/s | vision=near=-0.005, far=-0.008 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992895.937966376] [simulation_noise]: NOISE | v_req=0.1791 v_applied=0.1765 m/s | w_req=-0.0081 w_applied=-0.0031 rad/s | gyro_y_delta=-0.00003 rad/s | wheel_delta=+0.00028 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992897.246271391] [lane_controller]: PROGRESS | progress=3.76/10.00 m | left=6.24 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.007 rad/s | vision=near=-0.004, far=-0.006 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992898.499949000] [lane_controller]: PROGRESS | progress=3.94/10.00 m | left=6.06 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.002 rad/s | vision=near=-0.002, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992898.500058550] [simulation_noise]: NOISE | v_req=0.1810 v_applied=0.1761 m/s | w_req=-0.0018 w_applied=-0.0001 rad/s | gyro_y_delta=+0.00029 rad/s | wheel_delta=-0.00064 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992899.796878985] [lane_controller]: PROGRESS | progress=4.12/10.00 m | left=5.88 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=-0.001, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992901.083075951] [simulation_noise]: NOISE | v_req=0.1783 v_applied=0.1819 m/s | w_req=+0.0045 w_applied=+0.0055 rad/s | gyro_y_delta=+0.00226 rad/s | wheel_delta=+0.00138 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992901.141965634] [lane_controller]: PROGRESS | progress=4.31/10.00 m | left=5.69 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.002, far=+0.002 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992902.462465930] [lane_controller]: PROGRESS | progress=4.49/10.00 m | left=5.51 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.002 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992903.697311429] [simulation_noise]: NOISE | v_req=0.1807 v_applied=0.1781 m/s | w_req=+0.0041 w_applied=+0.0072 rad/s | gyro_y_delta=-0.00181 rad/s | wheel_delta=+0.00127 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992903.757863583] [lane_controller]: PROGRESS | progress=4.67/10.00 m | left=5.33 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.000 rad/s | vision=near=+0.001, far=+0.002 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992905.035615147] [lane_controller]: PROGRESS | progress=4.84/10.00 m | left=5.16 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.005 rad/s | vision=near=+0.003, far=+0.006 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992906.249288511] [simulation_noise]: NOISE | v_req=0.1795 v_applied=0.1767 m/s | w_req=+0.0079 w_applied=+0.0058 rad/s | gyro_y_delta=+0.00154 rad/s | wheel_delta=-0.00067 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992906.309866208] [lane_controller]: PROGRESS | progress=5.02/10.00 m | left=4.98 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.005 rad/s | vision=near=+0.005, far=+0.007 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992907.585919415] [lane_controller]: PROGRESS | progress=5.20/10.00 m | left=4.80 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.004 rad/s | vision=near=+0.003, far=+0.002 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992908.754960352] [simulation_noise]: NOISE | v_req=0.1778 v_applied=0.1816 m/s | w_req=+0.0049 w_applied=+0.0031 rad/s | gyro_y_delta=+0.00178 rad/s | wheel_delta=+0.00067 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992908.812918860] [lane_controller]: PROGRESS | progress=5.38/10.00 m | left=4.62 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.004 rad/s | vision=near=+0.003, far=+0.006 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992910.070621604] [lane_controller]: PROGRESS | progress=5.56/10.00 m | left=4.44 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.000 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992911.302518788] [lane_controller]: PROGRESS | progress=5.74/10.00 m | left=4.26 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.000 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992911.302814305] [simulation_noise]: NOISE | v_req=0.1796 v_applied=0.1796 m/s | w_req=+0.0008 w_applied=+0.0028 rad/s | gyro_y_delta=-0.00030 rad/s | wheel_delta=+0.00067 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992912.558006004] [lane_controller]: PROGRESS | progress=5.92/10.00 m | left=4.08 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.006 rad/s | vision=near=+0.004, far=+0.007 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992913.822719244] [lane_controller]: PROGRESS | progress=6.10/10.00 m | left=3.90 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.005 rad/s | vision=near=+0.004, far=+0.007 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992913.822805323] [simulation_noise]: NOISE | v_req=0.1786 v_applied=0.1779 m/s | w_req=+0.0058 w_applied=+0.0061 rad/s | gyro_y_delta=+0.00001 rad/s | wheel_delta=-0.00002 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992915.093441842] [lane_controller]: PROGRESS | progress=6.28/10.00 m | left=3.72 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.007 rad/s | vision=near=+0.007, far=+0.009 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992916.359045308] [lane_controller]: PROGRESS | progress=6.46/10.00 m | left=3.54 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.006 rad/s | vision=near=+0.004, far=+0.006 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992916.359350444] [simulation_noise]: NOISE | v_req=0.1790 v_applied=0.1774 m/s | w_req=+0.0042 w_applied=-0.0029 rad/s | gyro_y_delta=+0.00399 rad/s | wheel_delta=+0.00020 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992916.558155570] [lane_controller]: PROGRESS | progress=6.63/10.00 m | left=3.37 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.008 rad/s | vision=near=+0.005, far=+0.008 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992917.809009259] [simulation_noise]: NOISE | v_req=0.1793 v_applied=0.1793 m/s | w_req=-0.0048 w_applied=+0.0005 rad/s | gyro_y_delta=-0.00008 rad/s | wheel_delta=+0.00065 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992917.809027832] [lane_controller]: PROGRESS | progress=6.81/10.00 m | left=3.19 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.004 rad/s | vision=near=-0.003, far=-0.006 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992919.051752887] [lane_controller]: PROGRESS | progress=6.99/10.00 m | left=3.01 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.000 rad/s | vision=near=+0.001, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992920.304845502] [lane_controller]: PROGRESS | progress=7.18/10.00 m | left=2.82 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.004 rad/s | vision=near=-0.001, far=-0.004 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992920.304924272] [simulation_noise]: NOISE | v_req=0.1807 v_applied=0.1803 m/s | w_req=-0.0025 w_applied=+0.0026 rad/s | gyro_y_delta=+0.00039 rad/s | wheel_delta=-0.00027 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992921.578238722] [lane_controller]: PROGRESS | progress=7.36/10.00 m | left=2.64 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.000 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992922.821505606] [lane_controller]: PROGRESS | progress=7.54/10.00 m | left=2.46 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.008 rad/s | vision=near=+0.005, far=+0.007 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992922.823679372] [simulation_noise]: NOISE | v_req=0.1785 v_applied=0.1764 m/s | w_req=+0.0096 w_applied=-0.0024 rad/s | gyro_y_delta=-0.00487 rad/s | wheel_delta=+0.00014 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992924.076132210] [lane_controller]: PROGRESS | progress=7.71/10.00 m | left=2.29 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.009 rad/s | vision=near=+0.007, far=+0.010 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992925.387864401] [lane_controller]: PROGRESS | progress=7.89/10.00 m | left=2.11 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.007 rad/s | vision=near=-0.004, far=-0.008 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992925.458566389] [simulation_noise]: NOISE | v_req=0.1784 v_applied=0.1803 m/s | w_req=-0.0067 w_applied=-0.0016 rad/s | gyro_y_delta=-0.00043 rad/s | wheel_delta=-0.00037 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992926.695767844] [lane_controller]: PROGRESS | progress=8.07/10.00 m | left=1.93 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.003, far=+0.003 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992928.003721311] [lane_controller]: PROGRESS | progress=8.25/10.00 m | left=1.75 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.001 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992928.065423097] [simulation_noise]: NOISE | v_req=0.1797 v_applied=0.1822 m/s | w_req=-0.0014 w_applied=+0.0028 rad/s | gyro_y_delta=-0.00014 rad/s | wheel_delta=-0.00072 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992929.295095384] [lane_controller]: PROGRESS | progress=8.43/10.00 m | left=1.57 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.007 rad/s | vision=near=-0.005, far=-0.007 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992930.582173560] [lane_controller]: PROGRESS | progress=8.61/10.00 m | left=1.39 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.000 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992930.641572957] [simulation_noise]: NOISE | v_req=0.1802 v_applied=0.1786 m/s | w_req=+0.0005 w_applied=-0.0024 rad/s | gyro_y_delta=+0.00184 rad/s | wheel_delta=-0.00087 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992931.891666182] [lane_controller]: PROGRESS | progress=8.79/10.00 m | left=1.21 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=-0.003 rad/s | vision=near=-0.002, far=-0.004 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992933.167732358] [lane_controller]: PROGRESS | progress=8.97/10.00 m | left=1.03 m | v_odom=0.18 m/s | cmd_v=0.18 m/s | cmd_w=+0.001 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992933.189747245] [lane_controller]: Tape end visually confirmed at 8.974 m
+[simulation_noise.py-5] [INFO] [1797992933.238095625] [simulation_noise]: NOISE | v_req=0.1805 v_applied=0.1782 m/s | w_req=+0.0007 w_applied=+0.0041 rad/s | gyro_y_delta=-0.00147 rad/s | wheel_delta=+0.00153 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992934.455395569] [lane_controller]: PROGRESS | progress=9.08/10.00 m | left=0.92 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=-0.004 rad/s | vision=near=-0.003, far=-0.004 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992935.723930815] [lane_controller]: PROGRESS | progress=9.18/10.00 m | left=0.82 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=-0.001 rad/s | vision=near=-0.001, far=+0.000 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992935.787145903] [simulation_noise]: NOISE | v_req=0.1008 v_applied=0.1016 m/s | w_req=-0.0007 w_applied=-0.0013 rad/s | gyro_y_delta=+0.00113 rad/s | wheel_delta=-0.00091 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992937.010632220] [lane_controller]: PROGRESS | progress=9.28/10.00 m | left=0.72 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=-0.000 rad/s | vision=near=+0.000, far=+0.000 | state=Following camera lane
+[lane_controller.py-9] [INFO] [1797992938.310000911] [lane_controller]: PROGRESS | progress=9.38/10.00 m | left=0.62 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=-0.002 rad/s | vision=near=-0.002, far=-0.003 | state=Following camera lane
+[simulation_noise.py-5] [INFO] [1797992938.369156964] [simulation_noise]: NOISE | v_req=0.0991 v_applied=0.1002 m/s | w_req=-0.0019 w_applied=-0.0017 rad/s | gyro_y_delta=+0.00060 rad/s | wheel_delta=-0.00120 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992938.989834821] [lane_controller]: Camera-to-heading transition at 9.435 m; 0.565 m remaining
+[lane_controller.py-9] [INFO] [1797992938.990309298] [lane_controller]: Finishing with heading hold
+[lane_controller.py-9] [INFO] [1797992939.560721647] [lane_controller]: PROGRESS | progress=9.48/10.00 m | left=0.52 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=+0.001 rad/s | vision=no lane | state=Finishing with heading hold
+[lane_controller.py-9] [INFO] [1797992940.812277272] [lane_controller]: PROGRESS | progress=9.58/10.00 m | left=0.42 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=-0.000 rad/s | vision=no lane | state=Finishing with heading hold
+[simulation_noise.py-5] [INFO] [1797992940.872934636] [simulation_noise]: NOISE | v_req=0.1002 v_applied=0.1001 m/s | w_req=-0.0003 w_applied=+0.0031 rad/s | gyro_y_delta=-0.00251 rad/s | wheel_delta=+0.00135 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992942.077758707] [lane_controller]: PROGRESS | progress=9.68/10.00 m | left=0.32 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=+0.003 rad/s | vision=no lane | state=Finishing with heading hold
+[lane_controller.py-9] [INFO] [1797992943.322566470] [lane_controller]: PROGRESS | progress=9.78/10.00 m | left=0.22 m | v_odom=0.10 m/s | cmd_v=0.10 m/s | cmd_w=+0.001 rad/s | vision=no lane | state=Finishing with heading hold
+[simulation_noise.py-5] [INFO] [1797992943.377895514] [simulation_noise]: NOISE | v_req=0.0994 v_applied=0.1009 m/s | w_req=+0.0014 w_applied=+0.0060 rad/s | gyro_y_delta=-0.00069 rad/s | wheel_delta=+0.00097 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992944.586131893] [lane_controller]: PROGRESS | progress=9.88/10.00 m | left=0.12 m | v_odom=0.10 m/s | cmd_v=0.09 m/s | cmd_w=-0.003 rad/s | vision=no lane | state=Finishing with heading hold
+[lane_controller.py-9] [INFO] [1797992945.817490536] [lane_controller]: PROGRESS | progress=9.95/10.00 m | left=0.05 m | v_odom=0.05 m/s | cmd_v=0.04 m/s | cmd_w=-0.002 rad/s | vision=no lane | state=Finishing with heading hold
+[simulation_noise.py-5] [INFO] [1797992945.884110347] [simulation_noise]: NOISE | v_req=0.0385 v_applied=0.0412 m/s | w_req=-0.0018 w_applied=+0.0021 rad/s | gyro_y_delta=+0.00058 rad/s | wheel_delta=-0.00027 m/s | range_delta=+0.00000 m
+[lane_controller.py-9] [INFO] [1797992947.061417065] [lane_controller]: PROGRESS | progress=9.99/10.00 m | left=0.01 m | v_odom=0.04 m/s | cmd_v=0.04 m/s | cmd_w=+0.003 rad/s | vision=no lane | state=Finishing with heading hold
+[lane_controller.py-9] [INFO] [1797992947.449664769] [lane_controller]: FINISHED | progress=10.001 m | time=61.40 s | max odom cross-track=0.001 m

@@ -1,0 +1,11 @@
+
+Requesting state for world [default]...
+
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="camera"]/gz_frame_id:<data-string>:L674]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<data-string>:L681]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_footprint"]/sensor[@name="front_ultrasonic"]/gz_frame_id:<data-string>:L710]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+Model: [16]
+  - Name: amr
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [10.003100 0.000215 -0.000000]
+    [0.000000 0.000000 -0.003533]

@@ -1,0 +1,3 @@
+[lane_controller.py-9] [INFO] [1797992933.189747245] [lane_controller]: Tape end visually confirmed at 8.974 m
+[lane_controller.py-9] [INFO] [1797992938.989834821] [lane_controller]: Camera-to-heading transition at 9.435 m; 0.565 m remaining
+[lane_controller.py-9] [INFO] [1797992947.449664769] [lane_controller]: FINISHED | progress=10.001 m | time=61.40 s | max odom cross-track=0.001 m

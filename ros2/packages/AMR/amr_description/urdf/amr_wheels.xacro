@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="left_wheel_link">
+    <inertial>
+      <origin xyz="8.14914429936e-12 0 0.000522284941951" rpy="0 0 0"/>
+      <mass value="0.07"/>
+      <inertia ixx="5.44347816346e-05" ixy="0" ixz="0" iyy="5.44347731468e-05" iyz="0" izz="8.95955780507e-05"/>
+    </inertial>
+    <visual name="left_wheel">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/02_Wheel.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><cylinder radius="0.0425" length="0.0355"/></geometry></collision>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="left_wheel_link"/>
+    <origin xyz="0 0.1 0" rpy="1.57079632679 0 0"/><axis xyz="0 0 -1"/>
+    <limit effort="5.0" velocity="12.0"/><dynamics damping="0.02" friction="0.01"/>
+  </joint>
+  <link name="right_wheel_link">
+    <inertial>
+      <origin xyz="8.14914429936e-12 0 0.000522284941951" rpy="0 0 0"/>
+      <mass value="0.07"/>
+      <inertia ixx="5.44347816346e-05" ixy="0" ixz="0" iyy="5.44347731468e-05" iyz="0" izz="8.95955780507e-05"/>
+    </inertial>
+    <visual name="right_wheel">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/02_Wheel.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><cylinder radius="0.0425" length="0.0355"/></geometry></collision>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="right_wheel_link"/>
+    <origin xyz="0 -0.1 0" rpy="1.57079632679 0 3.14159265359"/><axis xyz="0 0 1"/>
+    <limit effort="5.0" velocity="12.0"/><dynamics damping="0.02" friction="0.01"/>
+  </joint>
+</robot>
