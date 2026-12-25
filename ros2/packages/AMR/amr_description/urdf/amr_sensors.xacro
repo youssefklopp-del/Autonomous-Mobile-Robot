@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="camera_link">
+    <inertial>
+      <origin xyz="5.3379003621e-07 0.0208405479476 0.00164846986039" rpy="0 0 0"/>
+      <mass value="0.0581895313749"/>
+      <inertia ixx="1.58131997033e-05" ixy="1.63472667191e-11" ixz="-4.43016818493e-10" iyy="2.57467677128e-05" iyz="-1.89932343221e-06" izz="2.91585135743e-05"/>
+    </inertial>
+    <visual name="hikvision_ds_u02_level_forward">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/06_Hikvision_DS-U02.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="sensor_black"/>
+    </visual>
+  </link>
+  <joint name="camera_joint" type="fixed"><parent link="base_link"/><child link="camera_link"/><origin xyz="0.18 0 0.0325" rpy="1.57079632679 0 1.57079632679"/></joint>
+  <link name="imu_link">
+    <inertial>
+      <origin xyz="0.00735654534255 0.0105102177904 0.0149169872871" rpy="0 0 0"/>
+      <mass value="0.000529334388569"/>
+      <inertia ixx="1.29519280339e-08" ixy="-1.44342791082e-10" ixz="-2.32930395931e-10" iyy="3.02242249417e-08" iyz="-1.58233333167e-09" izz="1.92676777333e-08"/>
+    </inertial>
+    <visual name="mpu6050_sensing_package">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://amr_description/meshes/visual/16_MPU_6050_IMU.ipt.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="board_blue"/>
+    </visual>
+  </link>
+  <joint name="imu_joint" type="fixed"><parent link="base_link"/><child link="imu_link"/><origin xyz="0.034075396 -0.009135916 0.006432133" rpy="1.57079632679 0 1.57079632679"/></joint>
+  <!-- Generic twin-transducer ultrasonic module, centred on the front panel.
+       Sensor +X points forward, tilted 8 degrees up. The lower edge of the
+       15-degree acoustic cone clears the ground at this low mounting height. -->
+  <xacro:property name="ultrasonic" value="${xacro.load_yaml('$(find amr_description)/config/ultrasonic.yaml')}"/>
+  <link name="ultrasonic_link">
+    <inertial>
+      <origin xyz="-0.012 0 0"/>
+      <mass value="0.028"/>
+      <inertia ixx="5.8543e-6" ixy="0" ixz="0" iyy="1.9717e-6" iyz="0" izz="5.5673e-6"/>
+    </inertial>
+    <visual name="ultrasonic_board">
+      <origin xyz="-0.016 0 0"/>
+      <geometry><box size="0.003 0.045 0.022"/></geometry>
+      <material name="board_blue"/>
+    </visual>
+    <visual name="ultrasonic_transmitter">
+      <origin xyz="-0.008 0.012 0" rpy="0 1.5707963267948966 0"/>
+      <geometry><cylinder radius="0.008" length="0.012"/></geometry>
+      <material name="steel"/>
+    </visual>
+    <visual name="ultrasonic_receiver">
+      <origin xyz="-0.008 -0.012 0" rpy="0 1.5707963267948966 0"/>
+      <geometry><cylinder radius="0.008" length="0.012"/></geometry>
+      <material name="steel"/>
+    </visual>
+    <visual name="ultrasonic_transmitter_face">
+      <origin xyz="-0.0018 0.012 0" rpy="0 1.5707963267948966 0"/>
+      <geometry><cylinder radius="0.0062" length="0.0004"/></geometry>
+      <material name="sensor_black"/>
+    </visual>
+    <visual name="ultrasonic_receiver_face">
+      <origin xyz="-0.0018 -0.012 0" rpy="0 1.5707963267948966 0"/>
+      <geometry><cylinder radius="0.0062" length="0.0004"/></geometry>
+      <material name="sensor_black"/>
+    </visual>
+  </link>
+  <joint name="ultrasonic_joint" type="fixed">
+    <parent link="base_link"/><child link="ultrasonic_link"/>
+    <origin xyz="0.215 0 -0.001" rpy="0 -0.13962634015954636 0"/>
+  </joint>
+  <link name="camera_optical_frame"/>
+  <joint name="camera_optical_joint" type="fixed">
+    <parent link="camera_link"/><child link="camera_optical_frame"/>
+    <!-- CAD camera local +Z is lens-forward; rotate X/Y 180 degrees for optical X-right, Y-down. -->
+    <origin xyz="0 0 0" rpy="0 0 3.141592653589793"/>
+  </joint>
+</robot>

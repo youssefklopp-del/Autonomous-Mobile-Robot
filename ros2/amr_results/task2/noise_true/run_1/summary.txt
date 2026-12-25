@@ -1,0 +1,5 @@
+[task2_controller.py-9] [INFO] [1797993236.955499012] [task2_controller]: OBSTACLE 1 DETECTED | ultrasonic=0.749 m | x=2.941 m | changing LEFT
+[task2_controller.py-9] [INFO] [1797993248.292208312] [task2_controller]: LANE CHANGE 1 COMPLETE | x=3.724 m | y_track=+0.419 m
+[task2_controller.py-9] [INFO] [1797993274.189514502] [task2_controller]: OBSTACLE 2 DETECTED | ultrasonic=0.759 m | x=6.935 m | changing RIGHT
+[task2_controller.py-9] [INFO] [1797993285.643190838] [task2_controller]: LANE CHANGE 2 COMPLETE | x=7.720 m | y_track=+0.002 m
+[task2_controller.py-9] [INFO] [1797993321.609745549] [task2_controller]: FINISHED | x_track=10.002 m | y_track=+0.029 m | yaw_imu=-0.12 deg | time=81.60 s | changes=2

@@ -1,0 +1,12 @@
+simulation_noise:
+  ros__parameters:
+    # Mild experimental settings. Values are not hardware calibration results.
+    seed: 443
+    motion_linear_std: 0.002        # m/s, stationary correlated disturbance
+    motion_angular_std: 0.005       # rad/s, stationary correlated disturbance
+    motion_correlation_time: 0.4   # seconds of simulation time
+    command_timeout: 0.25          # seconds of simulation time
+    imu_gyro_std: 0.0015           # rad/s, each gyro axis
+    imu_accel_std: 0.01            # m/s^2, each acceleration axis
+    wheel_speed_std: 0.001         # m/s, odometry twist.linear.x only
+    ultrasonic_std: 0.005          # metres, finite valid echoes only
