@@ -1,0 +1,180 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "inner_corners": [
+    9,
+    6
+  ],
+  "measured_square_mm": 25.0,
+  "camera_matrix": [
+    [
+      500.7195323304232,
+      0.0,
+      288.3272457393133
+    ],
+    [
+      0.0,
+      475.55320856205856,
+      209.18044830503703
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    1.0528539848001182,
+    -9.027609860118659,
+    0.06645876286510854,
+    0.05900137433710053,
+    19.457569395963937
+  ],
+  "rms_reprojection_px": 2.750872072936354,
+  "per_view_errors": [
+    {
+      "file": "frame_000156.png",
+      "rms_px": 1.0893548727035522
+    },
+    {
+      "file": "frame_000271.png",
+      "rms_px": 0.7556642293930054
+    },
+    {
+      "file": "frame_000309.png",
+      "rms_px": 0.7551625370979309
+    },
+    {
+      "file": "frame_000504.png",
+      "rms_px": 2.78706955909729
+    },
+    {
+      "file": "frame_000550.png",
+      "rms_px": 2.3533506393432617
+    },
+    {
+      "file": "frame_000824.png",
+      "rms_px": 4.344092845916748
+    },
+    {
+      "file": "frame_000870.png",
+      "rms_px": 4.205725193023682
+    },
+    {
+      "file": "frame_000916.png",
+      "rms_px": 4.1865973472595215
+    },
+    {
+      "file": "frame_000962.png",
+      "rms_px": 4.203468322753906
+    },
+    {
+      "file": "frame_001008.png",
+      "rms_px": 4.0542707443237305
+    },
+    {
+      "file": "frame_001054.png",
+      "rms_px": 2.7559285163879395
+    },
+    {
+      "file": "frame_001087.png",
+      "rms_px": 0.7239375710487366
+    },
+    {
+      "file": "frame_001133.png",
+      "rms_px": 0.7222046852111816
+    },
+    {
+      "file": "frame_001179.png",
+      "rms_px": 0.7205344438552856
+    },
+    {
+      "file": "frame_001225.png",
+      "rms_px": 0.7227436304092407
+    }
+  ],
+  "used_images": [
+    "frame_000156.png",
+    "frame_000271.png",
+    "frame_000309.png",
+    "frame_000504.png",
+    "frame_000550.png",
+    "frame_000824.png",
+    "frame_000870.png",
+    "frame_000916.png",
+    "frame_000962.png",
+    "frame_001008.png",
+    "frame_001054.png",
+    "frame_001087.png",
+    "frame_001133.png",
+    "frame_001179.png",
+    "frame_001225.png"
+  ],
+  "skipped_images": [
+    {
+      "file": "frame_000001.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000041.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000080.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000118.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000194.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000232.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000348.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000386.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000424.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000462.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000596.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000642.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000686.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000732.png",
+      "reason": "pattern not found"
+    },
+    {
+      "file": "frame_000778.png",
+      "reason": "pattern not found"
+    }
+  ],
+  "quality_status": "REQUIRES_REVIEW",
+  "notes": "RMS alone does not certify calibration. Review diverse coverage, independent straight lines/scale and camera focus/mode stability. No base-frame extrinsics are estimated here.",
+  "calibration_id": "1016a8643a9a8c13"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "MEASUREMENTS_REQUIRED_DO_NOT_BROADCAST",
+  "mount_id": "REPLACE_AFTER_MEASUREMENT",
+  "parent_frame": "base_link",
+  "child_frame": "camera_optical_frame",
+  "translation_m": [null, null, null],
+  "quaternion_xyzw": [null, null, null, null],
+  "camera_height_m": null,
+  "mount_verified": false,
+  "notes": "Record a measured parent-to-child optical-frame transform with the infrastructure team. A downward pitch value alone does not define the camera optical axes. This template is documentation; this package does not broadcast it or use it as a ground mapping."
+}

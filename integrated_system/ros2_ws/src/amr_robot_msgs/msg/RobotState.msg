@@ -1,0 +1,22 @@
+# Host receipt minus firmware sample age; not a synchronized exposure timestamp.
+std_msgs/Header header
+float64 x_m
+float64 y_m
+float64 yaw_rad
+float64 v_mps
+float64 w_radps
+float64 gyro_z_radps
+float64 front_m
+string sensor_kind
+bool obstacle_detected
+bool obstacle_valid
+bool imu_valid
+bool range_valid
+bool estop
+bool link_ready
+bool driver_armed
+bool physical
+string fault
+string boot_id
+uint64 feedback_seq
+uint64 ack_seq

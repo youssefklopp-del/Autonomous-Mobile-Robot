@@ -31,6 +31,7 @@ ros2/
 matlab_simulation/   Independent MATLAB models and experiments
 hardware_tests/      Bench tests, procedures and measured results
 docs/                Requirements, interfaces, decisions and reports
+integrated_system/   Final robot code (ROS 2 vision, control, ESP32 PID, integration)
 ```
 
 ## Parallel simulation workflow
@@ -50,3 +51,7 @@ docs/                Requirements, interfaces, decisions and reports
 ## Initial status
 
 This is a project scaffold. No working robot, firmware, ROS2 packages, Gazebo worlds, MATLAB model, or vision pipeline is claimed yet. Select and record compatible tool versions, hardware, parameters, and acceptance criteria before implementation.
+
+## Final robot code
+
+The code that ran on the robot (Raspberry Pi + ROS 2 Jazzy + ESP32) is in [integrated_system](integrated_system). Start with [integrated_system/OVERVIEW.md](integrated_system/OVERVIEW.md).

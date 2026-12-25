@@ -1,0 +1,27 @@
+{
+  "pixel_space": "undistorted",
+  "intrinsics_id": "17b86a0614441d3f",
+  "image_size": [
+    640,
+    480
+  ],
+  "camera_matrix": [
+    [
+      625.052302422149,
+      0.0,
+      308.73023932740824
+    ],
+    [
+      0.0,
+      625.5996597562536,
+      209.91438196685672
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_image": "/home/basyouni/Downloads/AMR_Integrated_System/calibration/robot_raw2.png",
+  "remap_policy": "same K, same image size, no crop"
+}

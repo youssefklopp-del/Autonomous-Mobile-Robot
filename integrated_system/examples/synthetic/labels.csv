@@ -1,0 +1,12 @@
+image,target_lane,expected_valid,lateral_error_px,lateral_error_m,heading_error_rad
+centered.png,single,1,-0.5,,
+lane_left.png,single,1,39.5,,
+lane_right.png,single,1,-40.5,,
+heading_left.png,single,1,,,
+gap.png,single,1,-0.5,,
+shadow.png,single,1,-0.5,,
+one_line.png,single,0,-0.5,,
+lost.png,single,0,-0.5,,
+two_lanes_unselected.png,single,0,-0.5,,
+target_left.png,left,1,99.5,,
+target_right.png,right,1,-100.5,,

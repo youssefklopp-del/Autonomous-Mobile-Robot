@@ -1,0 +1,51 @@
+{
+  "task": 1,
+  "state": "COMPLETE",
+  "reason": "task_complete",
+  "lane_changes": 0,
+  "elapsed_s": 101.3,
+  "final_x_m": 10.005186951795336,
+  "final_y_m": 0.0,
+  "maximum_follow_center_error_m": 0.0,
+  "minimum_point_center_obstacle_distance_m": null,
+  "injection": null,
+  "noisy_observations": false,
+  "evidence": "Software peer with synthetic lane observations; no ROS, camera, physical motors or Gazebo tested.",
+  "transitions": [
+    {
+      "time_s": 0.1,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "state": "DISARMED",
+      "reason": "explicit_enable_required"
+    },
+    {
+      "time_s": 0.4,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "state": "WAITING",
+      "reason": "waiting_for_valid_metric_lane"
+    },
+    {
+      "time_s": 0.6,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "state": "ACQUIRE",
+      "reason": "road_reference_initialized"
+    },
+    {
+      "time_s": 0.9,
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "state": "FOLLOW",
+      "reason": "tracking"
+    },
+    {
+      "time_s": 101.3,
+      "x_m": 10.005,
+      "y_m": 0.0,
+      "state": "COMPLETE",
+      "reason": "task_complete"
+    }
+  ]
+}

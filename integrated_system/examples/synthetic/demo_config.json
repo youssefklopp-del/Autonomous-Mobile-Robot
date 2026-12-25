@@ -1,0 +1,19 @@
+{
+  "profile": "synthetic_unit_cases",
+  "mount_id": "synthetic_mount",
+  "roi_top": 0.55,
+  "roi_bottom": 0.92,
+  "threshold_mode": "manual",
+  "threshold": 75,
+  "rows": 32,
+  "min_coverage": 0.65,
+  "max_residual_px": 6.0,
+  "target_lane": "single",
+  "timeout_s": 0.5,
+  "smoothing_alpha": 1,
+  "lookahead_m": 0.4,
+  "lane_width_m": 0.4,
+  "width_tolerance_m": 0.08,
+  "intrinsics_file": "",
+  "ground_file": "synthetic_ground.json"
+}

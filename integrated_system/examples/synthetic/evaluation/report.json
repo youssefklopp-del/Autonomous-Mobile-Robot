@@ -1,0 +1,26 @@
+{
+  "samples": 11,
+  "metric_valid_predictions": 8,
+  "true_valid": 8,
+  "false_valid": 0,
+  "true_invalid": 3,
+  "missed_valid": 0,
+  "source": "user_labeled_dataset; inspect labels provenance",
+  "errors": {
+    "lateral_error_px": {
+      "count": 7,
+      "rmse": 1.3923737144427707e-13,
+      "mae": 1.2992781453898974e-13
+    },
+    "lateral_error_m": {
+      "count": 0,
+      "rmse": null,
+      "mae": null
+    },
+    "heading_error_rad": {
+      "count": 0,
+      "rmse": null,
+      "mae": null
+    }
+  }
+}

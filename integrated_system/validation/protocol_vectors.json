@@ -1,0 +1,41 @@
+[
+  {
+    "payload": {
+      "v": 1,
+      "type": "cmd",
+      "session": "golden-session",
+      "seq": 1,
+      "enable": false,
+      "v_mps": 0.0,
+      "w_radps": 0.0,
+      "ttl_ms": 200
+    },
+    "frame_utf8": "{\"enable\":false,\"seq\":1,\"session\":\"golden-session\",\"ttl_ms\":200,\"type\":\"cmd\",\"v\":1,\"v_mps\":0.0,\"w_radps\":0.0}\t69d68d00\n",
+    "frame_hex": "7b22656e61626c65223a66616c73652c22736571223a312c2273657373696f6e223a22676f6c64656e2d73657373696f6e222c2274746c5f6d73223a3230302c2274797065223a22636d64222c2276223a312c22765f6d7073223a302e302c22775f7261647073223a302e307d0936396436386430300a"
+  },
+  {
+    "payload": {
+      "v": 1,
+      "type": "feedback",
+      "boot_id": "golden-boot",
+      "session": "golden-session",
+      "seq": 1,
+      "ack": 1,
+      "uptime_ms": 100,
+      "sample_ms": 95,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "gyro_z_radps": 0.0,
+      "imu_valid": true,
+      "sensor_kind": "ir",
+      "obstacle_detected": false,
+      "obstacle_valid": true,
+      "front_m": null,
+      "range_valid": false,
+      "estop": false,
+      "fault": ""
+    },
+    "frame_utf8": "{\"ack\":1,\"boot_id\":\"golden-boot\",\"estop\":false,\"fault\":\"\",\"front_m\":null,\"gyro_z_radps\":0.0,\"imu_valid\":true,\"left_ticks\":0,\"obstacle_detected\":false,\"obstacle_valid\":true,\"range_valid\":false,\"right_ticks\":0,\"sample_ms\":95,\"sensor_kind\":\"ir\",\"seq\":1,\"session\":\"golden-session\",\"type\":\"feedback\",\"uptime_ms\":100,\"v\":1}\t7f74bdd2\n",
+    "frame_hex": "7b2261636b223a312c22626f6f745f6964223a22676f6c64656e2d626f6f74222c226573746f70223a66616c73652c226661756c74223a22222c2266726f6e745f6d223a6e756c6c2c226779726f5f7a5f7261647073223a302e302c22696d755f76616c6964223a747275652c226c6566745f7469636b73223a302c226f62737461636c655f6465746563746564223a66616c73652c226f62737461636c655f76616c6964223a747275652c2272616e67655f76616c6964223a66616c73652c2272696768745f7469636b73223a302c2273616d706c655f6d73223a39352c2273656e736f725f6b696e64223a226972222c22736571223a312c2273657373696f6e223a22676f6c64656e2d73657373696f6e222c2274797065223a22666565646261636b222c22757074696d655f6d73223a3130302c2276223a317d0937663734626464320a"
+  }
+]

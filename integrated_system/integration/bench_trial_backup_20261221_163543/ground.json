@@ -1,0 +1,92 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "pixel_space": "raw",
+  "intrinsics_id": "",
+  "image_points_px": [
+    [
+      46.93,
+      235.87
+    ],
+    [
+      615.08,
+      210.87
+    ],
+    [
+      119.36,
+      158.11
+    ],
+    [
+      476.03,
+      142.54
+    ]
+  ],
+  "ground_points_m": [
+    [
+      0.4,
+      0.2
+    ],
+    [
+      0.4,
+      -0.25
+    ],
+    [
+      0.8,
+      0.25
+    ],
+    [
+      0.8,
+      -0.25
+    ]
+  ],
+  "validation_image_px": [
+    [
+      116.89,
+      182.94
+    ],
+    [
+      481.34,
+      166.93
+    ]
+  ],
+  "validation_ground_m": [
+    [
+      0.6,
+      0.2
+    ],
+    [
+      0.6,
+      -0.2
+    ]
+  ],
+  "max_validation_error_m": 0.015,
+  "scope": "bench",
+  "frame_id": "bench_ground",
+  "mount_id": "temporary_mount_A",
+  "mount_verified": false,
+  "on_robot_validated": false,
+  "homography": [
+    [
+      8.369358101906626e-05,
+      0.0017924691705948732,
+      -1.4581466905059337
+    ],
+    [
+      0.0020369584270972354,
+      -5.3928059413348484e-05,
+      -0.5985890765984206
+    ],
+    [
+      -0.0006498559195145847,
+      -0.015042504078700005,
+      1.0
+    ]
+  ],
+  "fit_max_error_m": 5.485082542642241e-08,
+  "validation_max_error_m": 0.014064787483834476,
+  "validation_rms_m": 0.013665031484987673,
+  "validated": true,
+  "mapping_id": "a3fee89b653b099d"
+}

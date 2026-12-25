@@ -1,0 +1,16 @@
+{
+  "status": "UNMEASURED",
+  "wheel_radius_m": null,
+  "track_width_m": null,
+  "ticks_per_revolution": null,
+  "encoder_decoding": "RECORD_X1_X2_OR_X4_AND_GEARBOX_RATIO",
+  "robot_width_m": null,
+  "robot_length_m": null,
+  "front_sensor_x_m": null,
+  "gyro_bias_radps": null,
+  "imu_axes_verified": false,
+  "encoder_signs_verified": false,
+  "camera_mount_verified": false,
+  "side_lane_clearance_verified": false,
+  "notes": "Update system.hardware.task1/2.json after measurement; this file is evidence only."
+}

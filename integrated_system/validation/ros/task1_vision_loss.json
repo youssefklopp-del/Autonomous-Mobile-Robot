@@ -1,0 +1,32 @@
+{
+  "case": "task1_vision_loss",
+  "passed": true,
+  "state_history": [
+    "DISARMED",
+    "WAITING",
+    "ACQUIRE",
+    "FOLLOW",
+    "FAULT"
+  ],
+  "statuses": {
+    "driver": {
+      "mode": "mock",
+      "ready": true,
+      "armed": true,
+      "fault": "",
+      "bad_frames": 0,
+      "feedback_age_s": 0.0
+    },
+    "control": {
+      "state": "FAULT",
+      "reason": "lane_invalid_or_stale",
+      "task": 1,
+      "lane_changes": 0,
+      "v_mps": 0.0,
+      "w_radps": 0.0,
+      "mode": "mock"
+    }
+  },
+  "commands_received": 64,
+  "evidence": "ROS graph + software peer; no camera or hardware"
+}

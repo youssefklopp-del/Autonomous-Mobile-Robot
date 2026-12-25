@@ -1,0 +1,16 @@
+{
+  "profile": "robot_integration_test",
+  "mount_id": "fixed_webcam_A",
+  "roi_top": 0.3,
+  "roi_bottom": 0.48,
+  "threshold_mode": "manual",
+  "threshold": 130,
+  "target_lane": "single",
+  "timeout_s": 0.35,
+  "lookahead_m": 0.4,
+  "lane_width_m": 0.4,
+  "width_tolerance_m": 0.06,
+  "intrinsics_file": "/home/basyouni/Downloads/AMR_Integrated_System/calibration/webcam_k3_trial.json",
+  "ground_file": "",
+  "tracking_tolerance_m": 0.1
+}
